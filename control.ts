@@ -26,8 +26,7 @@ namespace control {
     //% weight="5"
     export function pauseUntilTimeUs(startTime: number, delay: number) {
         if (startTime == 0) startTime = control.micros();
-        const waitCompletionTime = startTime + delay;
-        while (control.micros() < waitCompletionTime) control.waitMicros(50);
+        while ((control.micros() - startTime) < delay) control.waitMicros(50);
     }
 
 }
