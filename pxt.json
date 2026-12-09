@@ -8,6 +8,8 @@
     "files": [
         "README.md",
         "control.ts",
+        "docs/pause-until-time-ms.md",
+        "docs/pause-until-time-us.md",
         "_locales/ru/control-tools-strings.json",
         "_locales/ru/control-tools-jsdoc-strings.json"
     ],

@@ -8,6 +8,7 @@ namespace control {
     //% blockId="PauseUntilTimeMs"
     //% block="starting from $startTime|ms wait for $delay|ms"
     //% weight="6"
+    //% help=github:makecode-ev3-control-tools/docs/pause-until-time-ms
     export function pauseUntilTimeMs(startTime: number, delay: number) {
         if (startTime == 0) startTime = control.millis();
         const waitCompletionTime = startTime + delay;
@@ -22,6 +23,7 @@ namespace control {
     //% blockId="PauseUntilTimeUs"
     //% block="starting from $startTime us wait for $delay us"
     //% weight="5"
+    //% help=github:makecode-ev3-control-tools/docs/pause-until-time-us
     export function pauseUntilTimeUs(startTime: number, delay: number) {
         if (startTime == 0) startTime = control.micros();
         while ((control.micros() - startTime) < delay) control.waitMicros(50);
