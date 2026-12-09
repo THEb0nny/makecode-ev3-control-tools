@@ -1,6 +1,6 @@
 {
     "name": "control-tools",
-    "version": "2.1.3",
+    "version": "2.1.4",
     "description": "Custom control methods. The execution delay is at the specified time.",
     "dependencies": {
         "ev3": "*"
