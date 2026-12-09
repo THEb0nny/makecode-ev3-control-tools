@@ -1,24 +1,27 @@
+# Control Tools Extension for BrickCode (MakeCode) EV3
 
-> Открыть эту страницу в [https://theb0nny.github.io/makecode-ev3-control-tools/](https://theb0nny.github.io/makecode-ev3-control-tools/)
+Extension (`control-tools`) for LEGO MINDSTORMS EV3 in BrickCode (Microsoft MakeCode), providing custom timing control blocks for waiting until a specified time has elapsed from a given start timestamp.
 
-## Использовать это расширение
+## Implemented Features
 
-Этот репозиторий может быть добавлен в MakeCode как **расширение**.
+### Timing Helpers (`control` in `control.ts`)
+- `pauseUntilTimeMs(startTime, delay)` — waits until `startTime + delay` milliseconds is reached according to `control.millis()` (if `startTime` is `0`, uses the current `control.millis()`), yielding via `loops.pause(0.01)`. Useful for maintaining fixed-period control loops.
+- `pauseUntilTimeUs(startTime, delay)` — waits until `delay` microseconds have elapsed since `startTime` according to `control.micros()` (if `startTime` is `0`, uses the current `control.micros()`), polling with `control.waitMicros(50)`. Useful for high-precision timing in fast loops.
 
-* открыть [https://makecode.mindstorms.com/](https://makecode.mindstorms.com/)
-* нажмите на **Новый проект**
-* нажмите **Расширения** в меню-шестерёнке
-* найдите **https://github.com/theb0nny/makecode-ev3-control-tools** и импортируйте
+## Use as an Extension
 
-## Править этот проект
+* Open [https://makecode.mindstorms.com/](https://makecode.mindstorms.com/)
+* Click **New Project**
+* Click **Extensions** under the gearwheel menu
+* Search for **https://github.com/THEb0nny/makecode-ev3-control-tools** and import
 
-Редактировать этот репозиторий в MakeCode.
+## Edit This Project
 
-* открыть [https://makecode.mindstorms.com/](https://makecode.mindstorms.com/)
-* нажмите на **Импорт**, затем **Импорт URL**
-* вставьте **https://github.com/theb0nny/makecode-ev3-control-tools** и нажмите Импорт
+* Open [https://makecode.mindstorms.com/](https://makecode.mindstorms.com/)
+* Click **Import**, then **Import URL**
+* Paste **https://github.com/THEb0nny/makecode-ev3-control-tools** and click **Import**
 
-#### Метаданные (используются для поиска, рендеринга)
+#### Metadata (used for search, rendering)
 
 * for PXT/ev3
 <script src="https://makecode.com/gh-pages-embed.js"></script><script>makeCodeRender("{{ site.makecode.home_url }}", "{{ site.github.owner_name }}/{{ site.github.repository_name }}");</script>
