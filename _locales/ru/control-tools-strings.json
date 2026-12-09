@@ -1,0 +1,4 @@
+{
+  "control.pauseUntilTimeMs|block": "начиная от $startTime|мс ждать $delay|мс",
+  "control.pauseUntilTimeUs|block": "начиная от $startTime мкс ждать $delay мкс"
+}

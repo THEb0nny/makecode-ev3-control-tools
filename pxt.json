@@ -7,7 +7,9 @@
     },
     "files": [
         "README.md",
-        "control.ts"
+        "control.ts",
+        "_locales/ru/control-tools-strings.json",
+        "_locales/ru/control-tools-jsdoc-strings.json"
     ],
     "targetVersions": {
         "target": "1.4.41",

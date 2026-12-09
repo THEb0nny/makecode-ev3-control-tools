@@ -1,0 +1,8 @@
+{
+  "control.pauseUntilTimeMs": "Функция для ожидания завершения цикла в течение заданного времени в мсек.",
+  "control.pauseUntilTimeMs|param|delay": "время ожидания в мсек",
+  "control.pauseUntilTimeMs|param|startTime": "стартовое время в мсек",
+  "control.pauseUntilTimeUs": "Функция ожидания в микросекундах от заданного стартового времени.",
+  "control.pauseUntilTimeUs|param|delay": "время ожидания в мкс",
+  "control.pauseUntilTimeUs|param|startTime": "стартовое время в мкс"
+}
