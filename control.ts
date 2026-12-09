@@ -5,9 +5,9 @@ namespace control {
      * @param startTime start time in ms, eg: 0
      * @param delay wait duration in ms, eg: 10
      */
-    //% blockId="PauseUntilTimeMs"
+    //% blockId=PauseUntilTimeMs
     //% block="starting from $startTime|ms wait for $delay|ms"
-    //% weight="6"
+    //% weight=6
     //% help=github:makecode-ev3-control-tools/docs/pause-until-time-ms
     export function pauseUntilTimeMs(startTime: number, delay: number) {
         if (startTime == 0) startTime = control.millis();
@@ -20,9 +20,9 @@ namespace control {
      * @param startTime start time in us, eg: 0
      * @param delay wait duration in us, eg: 10
      */
-    //% blockId="PauseUntilTimeUs"
+    //% blockId=PauseUntilTimeUs
     //% block="starting from $startTime us wait for $delay us"
-    //% weight="5"
+    //% weight=5
     //% help=github:makecode-ev3-control-tools/docs/pause-until-time-us
     export function pauseUntilTimeUs(startTime: number, delay: number) {
         if (startTime == 0) startTime = control.micros();
