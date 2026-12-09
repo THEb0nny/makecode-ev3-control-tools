@@ -10,14 +10,14 @@ Extension (`control-tools`) for LEGO MINDSTORMS EV3 in BrickCode (Microsoft Make
 
 ## Use as an Extension
 
-* Open [https://makecode.mindstorms.com/](https://makecode.mindstorms.com/)
+* Open [https://brickcode.org/](https://brickcode.org/)
 * Click **New Project**
 * Click **Extensions** under the gearwheel menu
 * Search for **https://github.com/THEb0nny/makecode-ev3-control-tools** and import
 
 ## Edit This Project
 
-* Open [https://makecode.mindstorms.com/](https://makecode.mindstorms.com/)
+* Open [https://brickcode.org/](https://brickcode.org/)
 * Click **Import**, then **Import URL**
 * Paste **https://github.com/THEb0nny/makecode-ev3-control-tools** and click **Import**
 

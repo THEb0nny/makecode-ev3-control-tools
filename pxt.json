@@ -11,7 +11,8 @@
         "docs/pause-until-time-ms.md",
         "docs/pause-until-time-us.md",
         "_locales/ru/control-tools-strings.json",
-        "_locales/ru/control-tools-jsdoc-strings.json"
+        "_locales/ru/control-tools-jsdoc-strings.json",
+        "_locales/ru/README.md"
     ],
     "targetVersions": {
         "target": "1.4.41",
