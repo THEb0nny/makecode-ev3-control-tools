@@ -3,7 +3,7 @@
 Wait until the specified duration in microseconds has elapsed since a given start time.
 
 ```sig
-control.pauseUntilTimeUs(0, 10)
+control.pauseUntilTimeUs(0, 10000)
 ```
 
 Waits until `delay` microseconds have elapsed since `startTime` according to `control.micros()`. If `startTime` is `0`, the current time from `control.micros()` is used as the start time. Useful for high-precision timing in fast loops.

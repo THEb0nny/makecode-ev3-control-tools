@@ -18,7 +18,7 @@ namespace control {
     /**
      * Wait until the specified time in microseconds has elapsed since the start time.
      * @param startTime start time in us, eg: 0
-     * @param delay wait duration in us, eg: 10
+     * @param delay wait duration in us, eg: 10000
      */
     //% blockId=PauseUntilTimeUs
     //% block="starting from $startTime us wait for $delay us"
