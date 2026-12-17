@@ -12,7 +12,15 @@ namespace control {
     export function pauseUntilTimeMs(startTime: number, delay: number) {
         if (startTime == 0) startTime = control.millis();
         const waitCompletionTime = startTime + delay;
-        while (control.millis() < waitCompletionTime) loops.pause(0.01);
+        while (true) {
+            const remaining = waitCompletionTime - control.millis();
+            if (remaining <= 0) break;
+            if (remaining >= 3) {
+                loops.pause(1); // Спим, не греем CPU и отдаём управление другим задачам
+            } else {
+                control.waitMicros(50); // Точно дожидаемся последние 1-2 мс без перелёта
+            }
+        }
     }
 
     /**
@@ -26,7 +34,14 @@ namespace control {
     //% help=github:makecode-ev3-control-tools/docs/pause-until-time-us
     export function pauseUntilTimeUs(startTime: number, delay: number) {
         if (startTime == 0) startTime = control.micros();
-        while ((control.micros() - startTime) < delay) control.waitMicros(50);
+        while (true) {
+            const remaining = delay - (control.micros() - startTime);
+            if (remaining <= 0) break;
+            if (remaining >= 3000) {
+                pause(1); // Если ждать долго (>= 3 мс), отдаём квант фоновым задачам MakeCode
+            } else {
+                control.waitMicros(Math.min(remaining, 50)); // Точная доводка без перелёта на хвосте
+            }
+        }
     }
-
 }
